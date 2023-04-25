@@ -16,7 +16,7 @@ Example of usage in Terminal:
 rostopic pub /ur_hardware_interface/script_command std_msgs/String "movej([-1.68,-2.04,1.44,5.85,-0.33,3.84],1,1,0,0)"
 ```
 
-### pose configuration
+### Pose configuration
 Use the command
 ```bash
 movel(target pose,tool acceleration ,tool speed,time,0)

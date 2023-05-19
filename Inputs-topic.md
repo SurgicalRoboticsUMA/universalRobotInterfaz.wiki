@@ -26,6 +26,10 @@ Example of usage in Terminal:
 ```bash
 rostopic pub /ur_hardware_interface/script_command std_msgs/String "movel([0.2,0.3,0.5,0,0,3.14],1,1,0,0)"
 ```
+#### Increment the actual position of the tcp
+```bash
+rostopic pub /ur_hardware_interface/script_command std_msgs/String "movel(pose_trans(get_actual_tcp_pose(),p[-0.05,0,0,0,0,0]))"
+```
 
 ## 2. Send speed
 ### Joint speed
